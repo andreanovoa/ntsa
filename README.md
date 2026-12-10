@@ -2,7 +2,7 @@
 
 [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.21843575-blue.svg)](https://doi.org/10.5281/zenodo.21843575)
 [![PyPI](https://img.shields.io/pypi/v/ntsa)](https://pypi.org/project/ntsa/)
-[![Docs](https://img.shields.io/badge/docs-latest-blue)](https://novoa-lab.imperial.ac.uk/docs/ntsa/)
+[![Docs](https://img.shields.io/badge/docs-latest-blue)](https://andreanovoa.github.io/ntsa/)
 
 Characterizes the dynamical regime of a model from a single long trajectory:
 - Lyapunov exponents
@@ -16,7 +16,7 @@ plane-crossing Poincaré section | recurrence plot | 3-D MDS | Lyapunov spectrum
 
 
 
-**Documentation: [novoa-lab.imperial.ac.uk/docs/ntsa](https://novoa-lab.imperial.ac.uk/docs/ntsa/)**
+**Documentation: [andreanovoa.github.io/ntsa](https://andreanovoa.github.io/ntsa/)**
 | Tutorial: [`tutorial_ntsa.ipynb`](tutorial_ntsa.ipynb)
 
 
@@ -44,7 +44,7 @@ python -m ntsa.characterize          # 4-case demo -> figs/ntsa_defaults.pdf (+ 
 
 
 Works with any model implementing the model protocol —
-[`dynamodels`](https://novoa-lab.imperial.ac.uk/docs/dynamodels/) is the reference
+[`dynamodels`](https://andreanovoa.github.io/dynamodels/) is the reference
 implementation. Part of the same ecosystem as
 [romda](https://github.com/andreanovoa/romda) (real-time
 bias-aware data assimilation).
